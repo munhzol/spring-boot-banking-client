@@ -24,3 +24,29 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
+label {
+  font-weight: bold;
+  color: var(--color-gray-500);
+}
+
+
+@layer components {
+
+  input {
+    @apply rounded-sm w-full border-1 border-gray-300 focus:outline-none focus:ring-1 focus:ring-gray-400 focus:border-gray-400 p-1.5;
+  }
+
+  .btn-primary {
+    @apply bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded-sm shadow transition duration-200 w-full cursor-pointer;
+  }
+
+  .btn-disabled {
+    @apply bg-blue-400 text-white font-semibold py-2 px-4 rounded-lg opacity-60 cursor-not-allowed;
+  }
+
+  .btn-outline {
+    @apply border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white font-semibold py-2 px-4 rounded-lg transition duration-200;
+  }
+}
